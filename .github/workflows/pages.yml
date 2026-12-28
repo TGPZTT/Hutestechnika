@@ -1,0 +1,52 @@
+name: Hűtéstechnika – GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: A weboldal letöltése és ellenőrzése
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 4 --proto '=https' --proto-redir '=https' \
+            --output tananyag.zip \
+            https://github.com/TGPZTT/Hutestechnika/releases/download/v28/Hutestechnika-web-v28.zip
+          echo '30a5432df8498718e76e89fafa287d69a97fbb2c55344a69b7fc0322c35b6cd9  tananyag.zip' | sha256sum --check -
+          unzip -q tananyag.zip -d web
+          test -s web/index.html
+          test -s web/site/minta.html
+          test -s web/site/media28.js
+          test -s web/Videok/index.html
+      - name: Weboldal előkészítése
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: web
+          retention-days: 1
+
+  publish:
+    needs: package
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Közzététel a GitHub Pages felületén
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
