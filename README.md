@@ -7,7 +7,7 @@
 | [Tananyag](https://tgpztt.github.io/Hutestechnika/#tananyag) | 63 lecke ábrákkal, számításokkal és ellenőrző kérdésekkel |
 | [Feladatok](https://tgpztt.github.io/Hutestechnika/#gyakorlas) | 522 feladat, önálló gyakorlás és levezetések |
 | [Gyakorlat](https://tgpztt.github.io/Hutestechnika/#gyakorlat) | Munkafolyamatok, műszerleolvasás és szelepállások |
-| [Videótár](https://tgpztt.github.io/Hutestechnika/Videok/) | 65 tananyagi és 9 gyakorlati videó, magyar felirattal és fejezetekkel |
+| [Videótár](https://tgpztt.github.io/Hutestechnika/Videok/) | 65 oktatófilm és 9 gyakorlati videó, magyar felirattal és fejezetekkel |
 
 ## A haladás átvitele
 
@@ -15,6 +15,6 @@ A böngésző helyben tárolja az eredményeket és a könyvjelzőket. Másik es
 
 ## A kiadás fájljai
 
-A [weboldal teljes csomagja](https://github.com/TGPZTT/Hutestechnika/releases/download/v28/Hutestechnika-web-v28.zip) tartalmazza a forrásfájlokat, a képeket és a feliratokat. A lejátszó az MP4-fájlokat a [v28 kiadásból](https://github.com/TGPZTT/Hutestechnika/releases/tag/v28) tölti be. A weboldal közzététele előtt a [GitHub Pages munkafolyamat](.github/workflows/pages.yml) ellenőrzi a webcsomag SHA-256 összegét.
+A [weboldal teljes csomagja](https://github.com/TGPZTT/Hutestechnika/releases/download/v29/Hutestechnika-web-v29.zip) tartalmazza a forrásfájlokat, a képeket és a feliratokat. A lejátszó a [29. kiadásból](https://github.com/TGPZTT/Hutestechnika/releases/tag/v29) tölti be a három javított fejezetjegyzékű filmet, a többi 71 videót a [28. kiadásból](https://github.com/TGPZTT/Hutestechnika/releases/tag/v28). A weboldal közzététele előtt a [GitHub Pages munkafolyamat](.github/workflows/pages.yml) ellenőrzi a webcsomag SHA-256 összegét.
 
 [Képek és narráció forrásai](Videok/Kepek.txt)
