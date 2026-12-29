@@ -25,6 +25,8 @@ A böngésző helyben tárolja az eredményeket, a könyvjelzőket és a sorsol�
 
 ## A kiadás fájljai
 
-A [weboldal 32. kiadásának csomagja](https://github.com/TGPZTT/Hutestechnika/releases/download/v32/Hutestechnika-web-v32.zip) tartalmazza a forrásfájlokat, a képeket és a feliratokat. A lejátszó 73 filmet a [32. kiadásból](https://github.com/TGPZTT/Hutestechnika/releases/tag/v32) tölt be. A buborékpontot és a harmatpontot bemutató, változatlan film a [31. kiadásban](https://github.com/TGPZTT/Hutestechnika/releases/tag/v31) érhető el. A [GitHub Pages munkafolyamat](.github/workflows/pages.yml) közzététel előtt ellenőrzi a webcsomag SHA-256 összegét.
+A [33. kiadás webcsomagjában](https://github.com/TGPZTT/Hutestechnika/releases/download/v33/Hutestechnika-web-v33.zip) találod az oldal forrásfájljait, az ábrákat és a feliratokat. A [33. kiadásban](https://github.com/TGPZTT/Hutestechnika/releases/tag/v33) tíz tananyagfilm és mind a kilenc gyakorlati film frissült. A változatlan filmek a [32. kiadásból](https://github.com/TGPZTT/Hutestechnika/releases/tag/v32) töltődnek be.
+
+A [GitHub Pages munkafolyamat](.github/workflows/pages.yml) közzététel előtt ellenőrzi a webcsomag SHA-256 összegét.
 
 [Képek és narráció forrásai](Videok/Kepek.txt)
