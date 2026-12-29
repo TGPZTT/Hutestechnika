@@ -28,8 +28,8 @@ https://commons.wikimedia.org/wiki/File:Ecodan_outdoor_unit_in_the_snow.jpg
 CC BY-SA 4.0
 https://creativecommons.org/licenses/by-sa/4.0/
 
-12. Hűtőközegek és biztonság
-A kültéri egység belső részlete az 01. filmnél megadott PeterEastern-felvételből.
+01. A kültéri egység géptere
+PeterEastern, kivágás és magyar feliratok.
 Ecodan outdoor unit Internal view, CC BY-SA 4.0
 https://commons.wikimedia.org/wiki/File:Ecodan_outdoor_unit_Internal_view.jpg
 https://creativecommons.org/licenses/by-sa/4.0/
@@ -52,12 +52,12 @@ Személyes tanulásra készült összeállítás.
 A hűtőkör alkatrészei és a 28. kiadás új fényképes jelenetei
 A képkivágásokhoz magyar megnevezések és mozgó jelölések készültek. A módosított képekre is a feltüntetett licencek vonatkoznak.
 
-07B, Kristoferb, Refrigeration comp and coil.jpg
+07B, 60, Kristoferb, Refrigeration comp and coil.jpg
 https://commons.wikimedia.org/wiki/File:Refrigeration_comp_and_coil.jpg
 CC BY-SA 3.0
 https://creativecommons.org/licenses/by-sa/3.0
 
-07B, Neurotronix, Válvula de expansión termostática.jpg
+07B, 42, Neurotronix, Válvula de expansión termostática.jpg
 https://commons.wikimedia.org/wiki/File:V%C3%A1lvula_de_expansi%C3%B3n_termost%C3%A1tica.jpg
 CC BY-SA 4.0
 https://creativecommons.org/licenses/by-sa/4.0
@@ -72,7 +72,7 @@ https://commons.wikimedia.org/wiki/File:Stator_and_rotor_by_Zureks.JPG
 CC BY-SA 3.0
 https://creativecommons.org/licenses/by-sa/3.0
 
-33, Shixart1985, Ice on the heat pump closeup.jpg
+07, 33, Shixart1985, Ice on the heat pump closeup.jpg
 https://commons.wikimedia.org/wiki/File:Ice_on_the_heat_pump_closeup.jpg
 CC BY 2.0
 https://creativecommons.org/licenses/by/2.0
@@ -107,7 +107,7 @@ https://commons.wikimedia.org/wiki/File:Air_duct.jpg
 CC BY-SA 3.0
 https://creativecommons.org/licenses/by-sa/3.0
 
-25, 35, PeterEastern, Ecodan outdoor unit in the snow.jpg
+14, 25, 35, 42, PeterEastern, Ecodan outdoor unit in the snow.jpg
 https://commons.wikimedia.org/wiki/File:Ecodan_outdoor_unit_in_the_snow.jpg
 CC BY-SA 4.0
 https://creativecommons.org/licenses/by-sa/4.0
@@ -126,3 +126,21 @@ Kristoferb, Refrigeration comp and coil. Képrészlet magyar felirattal és jel�
 https://commons.wikimedia.org/wiki/File:Refrigeration_comp_and_coil.jpg
 CC BY-SA 3.0
 https://creativecommons.org/licenses/by-sa/3.0/
+
+
+A 31. kiadás képei
+
+05. A kétórás mérőcsaptelep és 60. A digitális vákuummérő
+Tanórai műszerfotók, részletnagyítással.
+
+47. A lakatfogó mérőpofái
+Shriram, Clampmeter.jpg. Nagyítás és magyar feliratok.
+https://commons.wikimedia.org/wiki/File:Clampmeter.jpg
+CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+
+60. Kompresszor a hűtőszekrény gépterében
+A 07B filmnél jegyzett Kristoferb-felvétel, részletnagyítással és magyar feliratokkal.
+
+42. A monoblokk és a termosztatikus adagolószelep
+A fagyvédelemnél PeterEastern kültéri felvétele, a szárítószűrő metszete mellett Neurotronix adagolószelep-fotója látható, kivágással és magyar feliratokkal.
