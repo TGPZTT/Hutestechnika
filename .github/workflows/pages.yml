@@ -23,12 +23,14 @@ jobs:
           set -euo pipefail
           curl --fail --location --retry 4 --proto '=https' --proto-redir '=https' \
             --output tananyag.zip \
-            https://github.com/TGPZTT/Hutestechnika/releases/download/v30.1/Hutestechnika-web-v30.1.zip
-          echo '1100fd9e69667df4251ed907f33d9826dc1dbeaa02314d26cde895a363ac774a  tananyag.zip' | sha256sum --check -
+            https://github.com/TGPZTT/Hutestechnika/releases/download/v31/Hutestechnika-web-v31.zip
+          echo 'c779fa838e39b113b599a235528e4732b1b5ad3ad24aa4b27a73db38b10684f8  tananyag.zip' | sha256sum --check -
           unzip -q tananyag.zip -d web
           test -s web/index.html
           test -s web/site/minta.html
           test -s web/site/media28.js
+          test -s web/site/vizsga32.js
+          test -s web/site/eredet32.js
           test -s web/Videok/index.html
       - name: Weboldal előkészítése
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
