@@ -23,8 +23,8 @@ jobs:
           set -euo pipefail
           curl --fail --location --retry 4 --proto '=https' --proto-redir '=https' \
             --output tananyag.zip \
-            https://github.com/TGPZTT/Hutestechnika/releases/download/v29/Hutestechnika-web-v29.zip
-          echo 'cef7acc9335b6792d3a50d5d8816f8d6c0dc6ef19c84b9cbcf9fde683652de0d  tananyag.zip' | sha256sum --check -
+            https://github.com/TGPZTT/Hutestechnika/releases/download/v30/Hutestechnika-web-v30.zip
+          echo '22575be65caac8d0f8f21c5e7074e94bc29e9deacdc69b023a224aae2bba568a  tananyag.zip' | sha256sum --check -
           unzip -q tananyag.zip -d web
           test -s web/index.html
           test -s web/site/minta.html
