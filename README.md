@@ -2,7 +2,7 @@
 
 **[A tankönyv megnyitása](https://tgpztt.github.io/Hutestechnika/)**
 
-[A legfrissebb változat letöltése (38c, 218 MiB)](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38c.zip)
+[A legfrissebb változat letöltése (38d, 219 MiB)](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38d.zip)
 
 A letöltött ZIP-fájlt csomagold ki, majd nyisd meg az `index.html` fájlt. A filmek lejátszásához internetkapcsolat kell.
 
@@ -29,7 +29,7 @@ A böngésző helyben tárolja az eredményeket, a könyvjelzőket és a sorsol�
 
 ## A kiadás fájljai
 
-A [38c webcsomagban](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38c.zip) találod az oldal forrásfájljait, az ábrákat és a feliratokat. A [38. kiadás mellékletei](https://github.com/TGPZTT/Hutestechnika/releases/tag/v38) között mind a 74 film külön letölthető.
+A [38d webcsomagban](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38d.zip) találod az oldal forrásfájljait, az ábrákat és a feliratokat. A [38. kiadás mellékletei](https://github.com/TGPZTT/Hutestechnika/releases/tag/v38) között mind a 74 film külön letölthető.
 
 A [GitHub Pages munkafolyamat](.github/workflows/pages.yml) közzététel előtt ellenőrzi a webcsomag SHA-256 összegét.
 
