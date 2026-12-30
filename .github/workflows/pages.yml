@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   package:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     timeout-minutes: 10
     steps:
       - name: A weboldal letöltése és ellenőrzése
@@ -60,7 +60,7 @@ jobs:
 
   publish:
     needs: package
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     timeout-minutes: 15
     permissions:
       pages: write
