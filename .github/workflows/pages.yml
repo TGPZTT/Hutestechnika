@@ -23,19 +23,35 @@ jobs:
           set -euo pipefail
           curl --fail --location --retry 4 --proto '=https' --proto-redir '=https' \
             --output tananyag.zip \
-            https://github.com/TGPZTT/Hutestechnika/releases/download/v33/Hutestechnika-web-v33.zip
-          echo '62bcbfc5b7f1682256ee1c857b722b6c208b7353000c58c8223ed500ee875124  tananyag.zip' | sha256sum --check -
+            https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38.zip
+          echo '30d03adddb291d113270935605e039993bef9f024e092dc8b96b753bf443f903  tananyag.zip' | sha256sum --check -
           unzip -q tananyag.zip -d web
-          test -s web/index.html
-          test -s web/site/minta.html
-          test -s web/site/media28.js
-          test -s web/site/vizsga32.js
-          test -s web/site/eredet32.js
-          test -s web/site/kiadas33.css
-          test -s web/site/tanulas33.js
-          test -s web/site/dontes33.js
-          test -s web/site/nezopont33.js
+          test -s web/Videok/Kepek.txt
           test -s web/Videok/index.html
+          test -s web/index.html
+          test -s web/site/app.js
+          test -s web/site/assets/studio38/ahead.webp
+          test -s web/site/assets/studio38/screw.webp
+          test -s web/site/betetekA38.js
+          test -s web/site/betetekB38.js
+          test -s web/site/eredet32.js
+          test -s web/site/fejezet37.css
+          test -s web/site/fejezet37.js
+          test -s web/site/feladatlap37.css
+          test -s web/site/feladatlap37.js
+          test -s web/site/film19.js
+          test -s web/site/filmek19.js
+          test -s web/site/gyfilm26.js
+          test -s web/site/hid28.js
+          test -s web/site/jegyzek38.css
+          test -s web/site/kapcsolat28.js
+          test -s web/site/katalogus37.css
+          test -s web/site/katalogus37.js
+          test -s web/site/media28.js
+          test -s web/site/minta.html
+          test -s web/site/muhely36.css
+          test -s web/site/tanulas33.js
+          test -s web/site/vizsga32.js
       - name: Weboldal előkészítése
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
