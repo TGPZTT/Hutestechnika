@@ -8,13 +8,9 @@ on:
 
 permissions: {}
 
-concurrency:
-  group: pages
-  cancel-in-progress: false
-
 jobs:
   package:
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-slim
     timeout-minutes: 10
     steps:
       - name: A weboldal letöltése és ellenőrzése
@@ -51,6 +47,10 @@ jobs:
           test -s web/site/minta.html
           test -s web/site/muhely36.css
           test -s web/site/tanulas33.js
+          test -s web/site/szabalyzo38.js
+          test -s web/site/feladatKepek38.js
+          test -s web/site/megoldasKepek38.js
+          test -s web/site/vizsgarajz38.js
           test -s web/site/vizsga32.js
       - name: Weboldal előkészítése
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
@@ -60,7 +60,10 @@ jobs:
 
   publish:
     needs: package
-    runs-on: ubuntu-24.04-arm
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    runs-on: ubuntu-slim
     timeout-minutes: 15
     permissions:
       pages: write
