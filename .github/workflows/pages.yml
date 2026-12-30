@@ -10,7 +10,7 @@ permissions: {}
 
 jobs:
   package:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - name: A weboldal letöltése és ellenőrzése
@@ -19,8 +19,8 @@ jobs:
           set -euo pipefail
           curl --fail --location --retry 4 --proto '=https' --proto-redir '=https' \
             --output tananyag.zip \
-            https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38d.zip
-          echo '2dcc549fe12e5f7bc0590685555ab5fcf4df131ff2a9ee150cedb7629b0a784a  tananyag.zip' | shasum -a 256 -c -
+            https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38e.zip
+          echo 'dbc1483bc45bf82ad63094febee08b8b1a0c4d1526ad63e76aaf25e789799886  tananyag.zip' | shasum -a 256 -c -
           unzip -q tananyag.zip -d web
           test -s web/Videok/Kepek.txt
           test -s web/Videok/index.html
@@ -63,7 +63,7 @@ jobs:
     concurrency:
       group: pages
       cancel-in-progress: false
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       pages: write
