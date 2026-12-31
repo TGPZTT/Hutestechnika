@@ -2,7 +2,7 @@
 
 **[A tankönyv megnyitása](https://tgpztt.github.io/Hutestechnika/)**
 
-[A legfrissebb változat letöltése (38f, 221 MiB)](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38f.zip)
+[A legfrissebb változat letöltése (38g, 221 MiB)](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38g.zip)
 
 A letöltött ZIP-fájlt csomagold ki, majd nyisd meg az `index.html` fájlt. A filmek lejátszásához internetkapcsolat kell.
 
@@ -13,7 +13,11 @@ A letöltött ZIP-fájlt csomagold ki, majd nyisd meg az `index.html` fájlt. A 
 | [Gyakorló](https://tgpztt.github.io/Hutestechnika/#gyakorlas/tanult) | Feladatonkénti ellenőrzés és válaszkulcs a tanult leckékből |
 | [Vizsgagyakorló](https://tgpztt.github.io/Hutestechnika/#gyakorlas/vizsga) | Közös leadás, részpontok, a hibás és kihagyott feladatok ismétlése |
 | [Gyakorlat](https://tgpztt.github.io/Hutestechnika/#gyakorlat) | 9 munkafolyamat, 34 önálló döntési helyzet, műszerleolvasás és szelepállások |
+| [Hétnapos tanulási terv](https://tgpztt.github.io/Hutestechnika/#terv) | Napi leckék, válogatott feladatok és gyakorlati munkák |
+| [Beállítások](https://tgpztt.github.io/Hutestechnika/#beallitasok) | Szabad haladás a tananyagban |
 | [Videótár](https://tgpztt.github.io/Hutestechnika/Videok/) | 65 oktatófilm és 9 gyakorlati videó, magyar felirattal és 573 fejezettel |
+
+A modulok csempéiről nyílik a leckék listája. A tananyag jelzi, hol tartasz. A későbbi fejezeteket jóváhagyással, szabad haladásnál közvetlenül nyithatod meg. A modul végén megjelenik a hozzá tartozó feladatsor.
 
 A lecke akkor számít megtanultnak, amikor a végén minden ellenőrző kérdésre helyesen válaszoltál. Mindkét gyakorló csak olyan feladatot választ, amelynek minden szükséges leckéjét teljesítetted. Az [összes feladat](https://tgpztt.github.io/Hutestechnika/#gyakorlas/mind) szabadon elérhető. A listában a témakör, a típus, a feladatsor és az eredet külön szűrhető.
 
@@ -31,26 +35,26 @@ A böngésző helyben tárolja az eredményeket, a könyvjelzőket és a sorsol�
 
 ## A kiadás fájljai
 
-A [38f webcsomagban](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38f.zip) találod az oldal forrásfájljait, az ábrákat és a feliratokat. A [38. kiadás mellékletei](https://github.com/TGPZTT/Hutestechnika/releases/tag/v38) között mind a 74 film külön letölthető.
+A [38g webcsomagban](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38g.zip) találod az oldal forrásfájljait, az ábrákat és a feliratokat. A [38. kiadás mellékletei](https://github.com/TGPZTT/Hutestechnika/releases/tag/v38) között mind a 74 film külön letölthető.
 
 A tananyag az aktuális filmeket nyitja meg. A kiadási oldalon a korábbi fájlok is elérhetők. Külön letöltéshez az alábbi jegyzékben válaszd ki a filmet.
 
 <details>
-<summary>A 38f változat 74 filmje</summary>
+<summary>A 38g változat 74 filmje</summary>
 
 | Sorszám | Film |
 | --- | --- |
 | 01 | [Merre áramlik a hő?](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/01-Merre-aramlik-a-ho-38f.mp4) |
-| 02 | [Energia és teljesítmény](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/02-Energia-es-teljesitmeny-38f.mp4) |
+| 02 | [Energia és teljesítmény](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/02-Energia-es-teljesitmeny-38g.mp4) |
 | 03 | [Vízmelegítés és energia](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/03-Vizmelegites-es-energia-38f.mp4) |
 | 04 | [Forrás és lecsapódás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/04-Forras-es-lecsapodas-vagas-38f.mp4) |
 | 05 | [A nyomás mérése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/05-A-nyomas-merese-38e.mp4) |
 | 06 | [Nyomás és forráspont](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/06-Telitesi-homerseklet-38f.mp4) |
-| 07 | [A hűtőkör működése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/07-A-hutokor-mukodese-38f.mp4) |
+| 07 | [A hűtőkör működése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/07-A-hutokor-mukodese-38g.mp4) |
 | 07B | [A hűtőkör alkatrészei a gépben és a rajzon](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/07B-A-hutokor-alkatreszei-vagas-38f.mp4) |
 | 08 | [A hűtőkör kapcsolási rajza](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/08-Hutokori-rajzok-38e.mp4) |
 | 09 | [A log p–h diagram](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/09-Log-p-h-diagram-38f.mp4) |
-| 10 | [COP, EER és energiamérleg](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/10-COP-es-EER-vagas-38f.mp4) |
+| 10 | [COP, EER és energiamérleg](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/10-COP-es-EER-vagas-38g.mp4) |
 | 11 | [A négyutas váltószelep](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/11-Negyutas-valtoszelep-38f.mp4) |
 | 12 | [Hűtőközegek és biztonság](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/12-Hutokozegek-es-biztonsag-38f.mp4) |
 | 12B | [Töltet, klímahatás és szivárgás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/12B-Toltet-es-klimahatas-38e.mp4) |
@@ -99,17 +103,17 @@ A tananyag az aktuális filmeket nyitja meg. A kiadási oldalon a korábbi fájl
 | 55 | [A termosztát kapcsolási határai](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/55-A-termosztat-kapcsolasi-hatarai-38f.mp4) |
 | 56 | [A szelepnyitás arányos szabályozása](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/56-A-szelepnyitas-aranyos-szabalyozasa-vagas-38f.mp4) |
 | 57 | [A hűtőkamra hőterhelése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/57-A-hutokamra-hoterhelese-38f.mp4) |
-| 58 | [A hűtőkamra leszívatásos vezérlése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/58-A-hutokamra-leszivatasos-vezerlese-38f.mp4) |
+| 58 | [A hűtőkamra leszívatásos vezérlése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/58-A-hutokamra-leszivatasos-vezerlese-38g.mp4) |
 | 59 | [Közvetlen és közvetett hűtés](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/59-Kozvetlen-es-kozvetett-hutes-vagas-38f.mp4) |
 | 60 | [Műszer és mérési hely](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/60-Muszer-es-meresi-hely-vagas-38f.mp4) |
 | 61 | [Nyomáspróba és lehűlés](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/61-Nyomasproba-es-lehules-38f.mp4) |
 | 62 | [A mérés dokumentálása](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/62-A-meres-dokumentalasa-38f.mp4) |
 | 63 | [Klímagáz adatbázis](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/63-Klimagaz-adatbazis-vagas-38f.mp4) |
-| G01 | [Split klíma beüzemelése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G01-Split-klima-beuzemelese-38f.mp4) |
-| G02 | [Tanórai szerelési gyakorlat](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G02-Tanorai-szerelesi-gyakorlat-38f.mp4) |
+| G01 | [Split klíma beüzemelése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G01-Split-klima-beuzemelese-38g.mp4) |
+| G02 | [Tanórai szerelési gyakorlat](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G02-Tanorai-szerelesi-gyakorlat-38g.mp4) |
 | G03 | [Monoblokk beüzemelése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G03-Monoblokk-beuzemelese.mp4) |
 | G04 | [A hat műhelyfeladat](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G04-A-hat-muhelyfeladat.mp4) |
-| G05 | [Leszívatás a kültéribe](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G05-Leszivatas-a-kulteribe.mp4) |
+| G05 | [Leszívatás a kültéribe](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G05-Leszivatas-a-kulteribe-38g.mp4) |
 | G06 | [Lefejtés palackba](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G06-Lefejtes-palackba.mp4) |
 | G07 | [Karbantartás és tisztítás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G07-Karbantartas-es-tisztitas-38f.mp4) |
 | G08 | [Csőmegmunkálás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G08-Csomegmunkalas.mp4) |
