@@ -2,7 +2,7 @@
 
 **[A tankönyv megnyitása](https://tgpztt.github.io/Hutestechnika/)**
 
-[A legfrissebb változat letöltése (38g, 221 MiB)](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38g.zip)
+[A legfrissebb változat letöltése (38l, 221 MiB)](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38l.zip)
 
 A letöltött ZIP-fájlt csomagold ki, majd nyisd meg az `index.html` fájlt. A filmek lejátszásához internetkapcsolat kell.
 
@@ -35,12 +35,12 @@ A böngésző helyben tárolja az eredményeket, a könyvjelzőket és a sorsol�
 
 ## A kiadás fájljai
 
-A [38g webcsomagban](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38g.zip) találod az oldal forrásfájljait, az ábrákat és a feliratokat. A [38. kiadás mellékletei](https://github.com/TGPZTT/Hutestechnika/releases/tag/v38) között mind a 74 film külön letölthető.
+A [38l webcsomagban](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38l.zip) találod az oldal forrásfájljait, az ábrákat és a feliratokat. A [38. kiadás mellékletei](https://github.com/TGPZTT/Hutestechnika/releases/tag/v38) között mind a 74 film külön letölthető.
 
 A tananyag az aktuális filmeket nyitja meg. A kiadási oldalon a korábbi fájlok is elérhetők. Külön letöltéshez az alábbi jegyzékben válaszd ki a filmet.
 
 <details>
-<summary>A 38g változat 74 filmje</summary>
+<summary>A 38l változat 74 filmje</summary>
 
 | Sorszám | Film |
 | --- | --- |
