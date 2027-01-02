@@ -2,7 +2,7 @@
 
 **[A tankönyv megnyitása](https://tgpztt.github.io/Hutestechnika/)**
 
-[A legfrissebb változat letöltése (38q2, 226 MiB)](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38q2.zip)
+[A legfrissebb változat letöltése (38q3, 234 MiB)](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38q3.zip)
 
 A letöltött ZIP-fájlt csomagold ki, majd nyisd meg az `index.html` fájlt. A filmek lejátszásához internetkapcsolat kell.
 
@@ -37,16 +37,16 @@ A böngésző helyben tárolja az eredményeket, a könyvjelzőket és a sorsol�
 
 ## A kiadás fájljai
 
-A [38q2 webcsomagban](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38q2.zip) találod az oldal forrásfájljait, az ábrákat és a feliratokat. A [38. kiadás mellékletei](https://github.com/TGPZTT/Hutestechnika/releases/tag/v38) között mind a 74 film külön letölthető.
+A [38q3 webcsomagban](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38q3.zip) találod az oldal forrásfájljait, az ábrákat és a feliratokat. A [38. kiadás mellékletei](https://github.com/TGPZTT/Hutestechnika/releases/tag/v38) között mind a 74 film külön letölthető.
 
 A tananyag az aktuális filmeket nyitja meg. A kiadási oldalon a korábbi fájlok is elérhetők. Külön letöltéshez az alábbi jegyzékben válaszd ki a filmet.
 
 <details>
-<summary>A 38q2 változat 74 filmje</summary>
+<summary>A 38q3 változat 74 filmje</summary>
 
 | Sorszám | Film |
 | --- | --- |
-| 01 | [Merre áramlik a hő?](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/01-Merre-aramlik-a-ho-38af.mp4) |
+| 01 | [Merre áramlik a hő?](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/01-Merre-aramlik-a-ho-38al.mp4) |
 | 02 | [Energia és teljesítmény](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/02-Energia-es-teljesitmeny-38x.mp4) |
 | 03 | [Vízmelegítés és energia](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/03-Vizmelegites-es-energia-38x.mp4) |
 | 04 | [Forrás és lecsapódás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/04-Forras-es-lecsapodas-38ae.mp4) |
@@ -73,53 +73,53 @@ A tananyag az aktuális filmeket nyitja meg. A kiadási oldalon a korábbi fájl
 | 23 | [Áramlás csőszűkületben](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/23-Aramlas-csoszukuletben-38ac.mp4) |
 | 24 | [Térfogatáram és hőleadás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/24-Terfogataram-es-holeadas-38af.mp4) |
 | 25 | [A hőszivattyú hőforrásai](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/25-A-hoszivattyu-hoforrasai-38ak.mp4) |
-| 26 | [Monoblokk és osztott hőszivattyú](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/26-Monoblokk-es-osztott-hoszivattyu-38ah.mp4) |
+| 26 | [Monoblokk és osztott hőszivattyú](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/26-Monoblokk-es-osztott-hoszivattyu-38al.mp4) |
 | 27 | [Vízoldali anyagkiírás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/27-Vizoldali-anyagkiiras-38ah.mp4) |
-| 28 | [Hőleadók a fűtési rendszerben](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/28-Holeadok-a-futesi-rendszerben-38ai.mp4) |
-| 29 | [Elágazás és beszabályozás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/29-Elagazas-es-beszabalyozas-38af.mp4) |
+| 28 | [Hőleadók a fűtési rendszerben](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/28-Holeadok-a-futesi-rendszerben-38al.mp4) |
+| 29 | [Elágazás és beszabályozás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/29-Elagazas-es-beszabalyozas-38al.mp4) |
 | 30 | [A szivattyú munkapontja](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/30-A-szivattyu-munkapontja-38af.mp4) |
 | 31 | [A puffertartály működése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/31-A-puffertartaly-mukodese-38ag.mp4) |
-| 32 | [A használati meleg víz előállítása](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/32-A-hasznalati-meleg-viz-eloallitasa-38af.mp4) |
-| 33 | [A kültéri hőcserélő leolvasztása](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/33-A-kulteri-hocserelo-leolvasztasa-38ai.mp4) |
-| 34 | [Befúvás és elszívás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/34-Befuvas-es-elszivas-38ag.mp4) |
-| 35 | [A légkezelő részei](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/35-A-legkezelo-reszei-38ag.mp4) |
-| 36 | [Légcsatornák és idomok](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/36-Legcsatornak-es-idomok-38ah.mp4) |
+| 32 | [A használati meleg víz előállítása](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/32-A-hasznalati-meleg-viz-eloallitasa-38al.mp4) |
+| 33 | [A kültéri hőcserélő leolvasztása](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/33-A-kulteri-hocserelo-leolvasztasa-38al.mp4) |
+| 34 | [Befúvás és elszívás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/34-Befuvas-es-elszivas-38al.mp4) |
+| 35 | [A légkezelő részei](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/35-A-legkezelo-reszei-38al.mp4) |
+| 36 | [Légcsatornák és idomok](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/36-Legcsatornak-es-idomok-38al.mp4) |
 | 37 | [Légcsere és csatornaméret](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/37-Legcsere-es-csatornameret-38af.mp4) |
-| 38 | [Ventilátortípusok](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/38-Ventilatortipusok-38ac.mp4) |
-| 39 | [A ventilátor munkapontja](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/39-A-ventilator-munkapontja-38u.mp4) |
-| 40 | [A légszűrő állapotának ellenőrzése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/40-A-legszuro-allapotanak-ellenorzese-38ab.mp4) |
+| 38 | [Ventilátortípusok](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/38-Ventilatortipusok-38al.mp4) |
+| 39 | [A ventilátor munkapontja](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/39-A-ventilator-munkapontja-38al.mp4) |
+| 40 | [A légszűrő állapotának ellenőrzése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/40-A-legszuro-allapotanak-ellenorzese-38al.mp4) |
 | 41 | [Hővisszanyerés az elszívott levegőből](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/41-Hovisszanyeres-az-elszivott-levegobol-38x.mp4) |
 | 42 | [Páratartalom és harmatpont](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/42-Paratartalom-es-harmatpont-38ag.mp4) |
-| 43 | [Hűtés és vízkiválás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/43-Hutes-es-vizkivalas-38ag.mp4) |
+| 43 | [Hűtés és vízkiválás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/43-Hutes-es-vizkivalas-38al.mp4) |
 | 44 | [Feszültség, áram és ellenállás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/44-Feszultseg-aram-es-ellenallas-38ae.mp4) |
 | 45 | [Soros és párhuzamos kapcsolás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/45-Soros-es-parhuzamos-kapcsolas-38t.mp4) |
 | 46 | [Villamos teljesítmény és energia](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/46-Villamos-teljesitmeny-es-energia-38ag.mp4) |
 | 47 | [Villamos mérések](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/47-Villamos-meresek-38q.mp4) |
 | 48 | [A relé a kapcsolási rajzon](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/48-A-rele-a-kapcsolasi-rajzon-38ag.mp4) |
-| 49 | [Villamos védelmek](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/49-Villamos-vedelmek-38ab.mp4) |
+| 49 | [Villamos védelmek](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/49-Villamos-vedelmek-38al.mp4) |
 | 50 | [A villamos motorok működése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/50-A-villamos-motorok-mukodese-38ag.mp4) |
-| 51 | [A villamos motor teljesítménye és árama](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/51-A-villamos-motor-teljesitmenye-es-arama-38ag.mp4) |
-| 52 | [Az érzékelők működése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/52-Az-erzekelok-mukodese-38ae.mp4) |
-| 53 | [Feszültségosztó és erősítő](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/53-Feszultsegoszto-es-erosito-38ai.mp4) |
+| 51 | [A villamos motor teljesítménye és árama](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/51-A-villamos-motor-teljesitmenye-es-arama-38al.mp4) |
+| 52 | [Az érzékelők működése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/52-Az-erzekelok-mukodese-38al.mp4) |
+| 53 | [Feszültségosztó és erősítő](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/53-Feszultsegoszto-es-erosito-38al.mp4) |
 | 54 | [Az indítás logikai feltételei](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/54-Az-inditas-logikai-feltetelei-38af.mp4) |
 | 55 | [A termosztát kapcsolási határai](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/55-A-termosztat-kapcsolasi-hatarai-38ai.mp4) |
 | 56 | [A szelepnyitás arányos szabályozása](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/56-A-szelepnyitas-aranyos-szabalyozasa-38af.mp4) |
 | 57 | [A hűtőkamra hőterhelése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/57-A-hutokamra-hoterhelese-38af.mp4) |
-| 58 | [A hűtőkamra leszívatásos vezérlése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/58-A-hutokamra-leszivatasos-vezerlese-38u.mp4) |
-| 59 | [Közvetlen és közvetett hűtés](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/59-Kozvetlen-es-kozvetett-hutes-38u.mp4) |
-| 60 | [Műszer és mérési hely](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/60-Muszer-es-meresi-hely-38ai.mp4) |
-| 61 | [Nyomáspróba és lehűlés](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/61-Nyomasproba-es-lehules-38ai.mp4) |
-| 62 | [A mérés dokumentálása](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/62-A-meres-dokumentalasa-38af.mp4) |
+| 58 | [A hűtőkamra leszívatásos vezérlése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/58-A-hutokamra-leszivatasos-vezerlese-38al.mp4) |
+| 59 | [Közvetlen és közvetett hűtés](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/59-Kozvetlen-es-kozvetett-hutes-38al.mp4) |
+| 60 | [Műszer és mérési hely](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/60-Muszer-es-meresi-hely-38al.mp4) |
+| 61 | [Nyomáspróba és lehűlés](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/61-Nyomasproba-es-lehules-38al.mp4) |
+| 62 | [A mérés dokumentálása](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/62-A-meres-dokumentalasa-38al.mp4) |
 | 63 | [Klímagáz adatbázis](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/63-Klimagaz-adatbazis-38ai.mp4) |
-| G01 | [Split klíma beüzemelése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G01-Split-klima-beuzemelese-38ae.mp4) |
-| G02 | [Tanórai szerelési gyakorlat](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G02-Tanorai-szerelesi-gyakorlat-38ae.mp4) |
-| G03 | [Monoblokk beüzemelése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G03-Monoblokk-beuzemelese-38af.mp4) |
-| G04 | [A hat műhelyfeladat](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G04-A-hat-muhelyfeladat-38ai.mp4) |
+| G01 | [Split klíma beüzemelése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G01-Split-klima-beuzemelese-38al.mp4) |
+| G02 | [Tanórai szerelési gyakorlat](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G02-Tanorai-szerelesi-gyakorlat-38al.mp4) |
+| G03 | [Monoblokk beüzemelése](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G03-Monoblokk-beuzemelese-38al.mp4) |
+| G04 | [A hat műhelyfeladat](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G04-A-hat-muhelyfeladat-38al.mp4) |
 | G05 | [Leszívatás a kültéribe](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G05-Leszivatas-a-kulteribe-38af.mp4) |
-| G06 | [Lefejtés palackba](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G06-Lefejtes-palackba-38ag.mp4) |
-| G07 | [Karbantartás és tisztítás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G07-Karbantartas-es-tisztitas-38ae.mp4) |
+| G06 | [Lefejtés palackba](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G06-Lefejtes-palackba-38al.mp4) |
+| G07 | [Karbantartás és tisztítás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G07-Karbantartas-es-tisztitas-38al.mp4) |
 | G08 | [Csőmegmunkálás](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G08-Csomegmunkalas-38u.mp4) |
-| G09 | [Hibakeresés és mérések](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G09-Hibakereses-es-meresek-38ae.mp4) |
+| G09 | [Hibakeresés és mérések](https://github.com/TGPZTT/Hutestechnika/releases/download/v38/G09-Hibakereses-es-meresek-38al.mp4) |
 
 </details>
 
