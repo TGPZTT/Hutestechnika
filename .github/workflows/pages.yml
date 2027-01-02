@@ -19,8 +19,8 @@ jobs:
           set -euo pipefail
           curl --fail --location --retry 4 --proto '=https' --proto-redir '=https' \
             --output tananyag.zip \
-            https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38q3.zip
-          echo 'edf97e7d917dbd5fef1d12e4441f1e759d249e547c8b40973333ce60a606a00a  tananyag.zip' | shasum -a 256 -c -
+            https://github.com/TGPZTT/Hutestechnika/releases/download/v38/Hutestechnika-web-v38q4.zip
+          echo 'e883468727aaf7184335d42bc0e4748a98de2c100911f1af7f78589c678c1da8  tananyag.zip' | shasum -a 256 -c -
           unzip -q tananyag.zip -d web
           test -s web/Videok/Kepek.txt
           test -s web/Videok/index.html
@@ -28,6 +28,12 @@ jobs:
           test -s web/site/app.js
           test -s web/site/kotet44.css
           test -s web/site/terbeli44.js
+          test -s web/site/epulet11.js
+          test -s web/site/motor11.js
+          test -s web/site/olaj10.js
+          test -s web/site/assets/nyito44/skala46.svg
+          test -s web/site/assets/nyito44/metszet46.svg
+          test -s web/site/assets/nyito44/vonal46.svg
           test -s web/site/lap44-0.js
           test -s web/site/viz44.js
           test -s web/site/assets/nyito44/gauges.webp
